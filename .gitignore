@@ -1,0 +1,11 @@
+# Unrelated datasets (including >100 MB reviews.csv.gz)
+*.csv.gz
+
+# Unrelated Power BI workbooks
+5FAdvDataCleaning1.pbix
+7F_Advanced-Cleaning.pbix
+7F_Sales_Basic-Cleaning.pbix
+Lab-12-DVGB.pbix
+Latest-7F.pbix
+Zomato-final.pbix
+sql-import.pbix

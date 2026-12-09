@@ -1,0 +1,255 @@
+-- ===============================================================================
+-- NAMMA METRO INTELLIGENCE: COMPLETE DAX MEASURES CATALOG (35+ MEASURES)
+-- Organized into 6 Logical Display Folders for Power BI Desktop
+-- ===============================================================================
+
+---------------------------------------------------------------------------------
+-- FOLDER 1: 01_Core_Volume_&_Flow
+---------------------------------------------------------------------------------
+
+[Total Daily Ridership] = 
+SUM(Fact_Daily_Ridership[Total_Ridership])
+
+[Total Station Entries] = 
+SUM(Fact_Station_Hourly[Entries])
+
+[Total Station Exits] = 
+SUM(Fact_Station_Hourly[Exits])
+
+[Total Turnstile Flow] = 
+SUM(Fact_Station_Hourly[Total_Turnstile_Flow])
+
+[Net Station Balance] = 
+[Total Station Entries] - [Total Station Exits]
+
+[Total OD Passenger Journeys] = 
+SUM(Fact_Station_Pairs[Passenger_Count])
+
+[Total Fare Revenue INR] = 
+SUM(Fact_Station_Pairs[Total_Revenue])
+
+[Average Fare Per Passenger] = 
+DIVIDE([Total Fare Revenue INR], [Total OD Passenger Journeys], 0)
+
+[Average Stations Travelled] = 
+AVERAGE(Fact_Station_Pairs[Stations_Travelled])
+
+
+---------------------------------------------------------------------------------
+-- FOLDER 2: 02_Time_Intelligence_&_Trends
+---------------------------------------------------------------------------------
+
+[Average Daily Ridership] = 
+AVERAGEX(
+    VALUES(Dim_Date[Date]), 
+    [Total Daily Ridership]
+)
+
+[Peak Day Ridership] = 
+MAXX(
+    VALUES(Dim_Date[Date]), 
+    [Total Daily Ridership]
+)
+
+[Ridership MTD] = 
+TOTALMTD([Total Daily Ridership], Dim_Date[Date])
+
+[Ridership Prior Month] = 
+CALCULATE(
+    [Total Daily Ridership], 
+    DATEADD(Dim_Date[Date], -1, MONTH)
+)
+
+[Ridership MoM Growth %] = 
+DIVIDE(
+    [Total Daily Ridership] - [Ridership Prior Month], 
+    [Ridership Prior Month], 
+    0
+)
+
+[Rolling 7D Average Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    DATESINPERIOD(Dim_Date[Date], LASTDATE(Dim_Date[Date]), -7, DAY)
+)
+
+[Ridership Prior Day] = 
+CALCULATE(
+    [Total Daily Ridership], 
+    DATEADD(Dim_Date[Date], -1, DAY)
+)
+
+[Ridership DoD Growth %] = 
+DIVIDE(
+    [Total Daily Ridership] - [Ridership Prior Day], 
+    [Ridership Prior Day], 
+    0
+)
+
+
+---------------------------------------------------------------------------------
+-- FOLDER 3: 03_Fare_Media_&_Digital_Adoption
+---------------------------------------------------------------------------------
+
+[Smart Card Ridership] = 
+SUM(Fact_Daily_Ridership[Total_Smart_Cards])
+
+[Smart Card Share %] = 
+DIVIDE([Smart Card Ridership], [Total Daily Ridership], 0)
+
+[QR Code Ridership] = 
+SUM(Fact_Daily_Ridership[Total_QR])
+
+[QR Code Share %] = 
+DIVIDE([QR Code Ridership], [Total Daily Ridership], 0)
+
+[Token Ridership] = 
+SUM(Fact_Daily_Ridership[Total_Tokens])
+
+[Token Share %] = 
+DIVIDE([Token Ridership], [Total Daily Ridership], 0)
+
+[NCMC Ridership] = 
+SUM(Fact_Daily_Ridership[Total_NCMC])
+
+[NCMC Share %] = 
+DIVIDE([NCMC Ridership], [Total Daily Ridership], 0)
+
+[Digital Ticketing Share %] = 
+DIVIDE(
+    [Smart Card Ridership] + [QR Code Ridership] + [NCMC Ridership], 
+    [Total Daily Ridership], 
+    0
+)
+
+[Commuter Ridership] = 
+SUM(Fact_Daily_Ridership[Commuter_Travel])
+
+[Casual Ridership] = 
+SUM(Fact_Daily_Ridership[Casual_Travel])
+
+[Commuter to Casual Ratio] = 
+DIVIDE([Commuter Ridership], [Casual Ridership], 0)
+
+
+---------------------------------------------------------------------------------
+-- FOLDER 4: 04_Peak_Hour_&_Temporal_Dynamics
+---------------------------------------------------------------------------------
+
+[Morning Peak Volume] = 
+CALCULATE(
+    [Total Turnstile Flow], 
+    Dim_Time[Time_Band] = "Morning Peak"
+)
+
+[Evening Peak Volume] = 
+CALCULATE(
+    [Total Turnstile Flow], 
+    Dim_Time[Time_Band] = "Evening Peak"
+)
+
+[Off Peak Volume] = 
+CALCULATE(
+    [Total Turnstile Flow], 
+    Dim_Time[Is_Peak_Hour] = FALSE
+)
+
+[Peak to Off-Peak Ratio] = 
+DIVIDE(
+    [Morning Peak Volume] + [Evening Peak Volume], 
+    [Off Peak Volume], 
+    0
+)
+
+[Weekday Average Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Day_Type] = "Weekday"
+)
+
+[Weekend Average Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Day_Type] = "Weekend"
+)
+
+[Weekend to Weekday Index] = 
+DIVIDE([Weekend Average Ridership], [Weekday Average Ridership], 0)
+
+
+---------------------------------------------------------------------------------
+-- FOLDER 5: 05_Station_Intelligence_&_Flow
+---------------------------------------------------------------------------------
+
+[Station Entry Rank] = 
+RANKX(
+    ALL(Dim_Stations[Station_Name]), 
+    [Total Station Entries], 
+    , 
+    DESC, 
+    Dense
+)
+
+[Top 10 Station Filter] = 
+IF([Station Entry Rank] <= 10, 1, 0)
+
+[Entry to Exit Ratio] = 
+DIVIDE([Total Station Entries], [Total Station Exits], 1)
+
+[Line Ridership Share %] = 
+DIVIDE(
+    [Total Station Entries], 
+    CALCULATE([Total Station Entries], ALL(Dim_Stations)), 
+    0
+)
+
+[Busiest Station Name] = 
+TOPN(
+    1, 
+    VALUES(Dim_Stations[Station_Name]), 
+    [Total Station Entries], 
+    DESC
+)
+
+
+---------------------------------------------------------------------------------
+-- FOLDER 6: 06_Impact_&_Policy_Evaluation
+---------------------------------------------------------------------------------
+
+[Pre-Yellow Line Avg Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Yellow_Line_Era] = "Pre-Yellow Line"
+)
+
+[Post-Yellow Line Avg Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Yellow_Line_Era] = "Post-Yellow Line"
+)
+
+[Yellow Line Uplift %] = 
+DIVIDE(
+    [Post-Yellow Line Avg Ridership] - [Pre-Yellow Line Avg Ridership], 
+    [Pre-Yellow Line Avg Ridership], 
+    0
+)
+
+[Holiday Event Avg Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Is_Event_Holiday] = TRUE
+)
+
+[Non-Holiday Avg Ridership] = 
+CALCULATE(
+    [Average Daily Ridership], 
+    Dim_Date[Is_Event_Holiday] = FALSE
+)
+
+[Holiday Impact Variance %] = 
+DIVIDE(
+    [Holiday Event Avg Ridership] - [Non-Holiday Avg Ridership], 
+    [Non-Holiday Avg Ridership], 
+    0
+)

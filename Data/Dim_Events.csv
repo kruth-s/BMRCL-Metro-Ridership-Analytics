@@ -1,0 +1,138 @@
+Date,Event,Event_Category
+2024-10-31,Diwali,Festival
+2024-11-01,Rajayotsava Day,Public Holiday
+2024-12-24,Christmas Eve,Festival
+2024-12-25,Christmas Day,Festival
+2024-12-31,New Year's Eve,Special Event
+2025-01-01,New Year's Day,Special Event
+2025-01-14,Makara Sankranti,Special Event
+2025-01-25,Ranji Trophy (Bangalore),Special Event
+2025-01-26,Republic Day,Public Holiday
+2025-02-08,Ed Sheeran Concert,Special Event
+2025-02-09,"Ed Sheeran Concert, Fare Hike",Special Event
+2025-02-10,Aero India D1,Special Event
+2025-02-11,Aero India D2,Special Event
+2025-02-12,Aero India D3,Special Event
+2025-02-13,Aero India D4,Special Event
+2025-02-14,"Aero India D5, Valentine's Day",Special Event
+2025-02-26,Mahashivratri,Special Event
+2025-03-09,IND v. PAK Champions Trophy Final (Dubai),Special Event
+2025-03-14,Holi,Special Event
+2025-03-22,Karnataka Bandh,Special Event
+2025-03-23,Toyota Bidadi Half Marathon,Special Event
+2025-03-30,Ugadi,Festival
+2025-03-31,Eid-ul-Fitr,Festival
+2025-04-10,Mahavir Jayanti,Special Event
+2025-04-14,Ambedkar Jayanti,Special Event
+2025-04-18,Good Friday,Special Event
+2025-04-20,Easter Sunday,Special Event
+2025-04-27,TCS World 10K Marathon,Special Event
+2025-04-30,Basava Jayanti,Special Event
+2025-05-01,May Day,Special Event
+2025-06-04,RCB Victory Tragedy,Cricket/Sports
+2025-06-07,Eid-al-Adha,Festival
+2025-07-06,Muharram,Special Event
+2025-08-08,Varalakshmi Pooja,Special Event
+2025-08-11,Yellow Line Begins,Special Event
+2025-08-15,Independence Day,Public Holiday
+2025-08-16,Sri Krishna Janmashtami,Special Event
+2025-08-27,Ganesh Chaturthi,Festival
+2025-09-05,Eid e Milad,Festival
+2025-09-07,Lunar Eclipse,Special Event
+2025-09-21,Mahalaya Amavasye,Special Event
+2025-09-28,India-Pakistan Asia cup Final,Special Event
+2025-10-01,Ayudha Pooja,Special Event
+2025-10-02,"Gandhi Jayanti, Vijaya Dashami",Public Holiday
+2025-10-07,Maharishi Valmiki Jayanti,Special Event
+2025-10-20,Diwali,Festival
+2025-10-22,Diwali,Festival
+2025-11-01,Kannada Rajyothsava,Special Event
+2025-11-05,Gurunanak Jayanti,Special Event
+2025-11-08,Kanakadasa Jayanti,Special Event
+2025-12-25,Christmas Day,Festival
+2026-01-01,New Year's Day,Special Event
+2026-01-14,Makara Sankranti / Uttarayana Punyakala,Special Event
+2026-01-26,Republic Day,Public Holiday
+2026-02-07,T20 World Cup begins; IND v USA (Mumbai),Special Event
+2026-02-09,Namma Metro fare hike,Special Event
+2026-02-12,"IND v Namibia, T20 World Cup (Delhi)",Special Event
+2026-02-14,Valentine's Day; Bandland Festival D1,Special Event
+2026-02-15,IND v PAK T20 World Cup (Colombo); Mahashivratri; Bandland Festival D2,Special Event
+2026-02-17,Annular solar eclipse (not visible from India),Special Event
+2026-02-18,"IND v Netherlands, T20 World Cup (Ahmedabad)",Special Event
+2026-02-22,"SA v IND, T20 World Cup Super Eights",Special Event
+2026-02-26,"IND v Zimbabwe, T20 World Cup Super Eights",Special Event
+2026-03-01,"WI v IND, T20 World Cup Super Eights",Special Event
+2026-03-02,Holi,Special Event
+2026-03-03,Total lunar eclipse,Special Event
+2026-03-04,Holi (North India observance),Special Event
+2026-03-05,IND v ENG T20 World Cup semi-final (Mumbai),Special Event
+2026-03-08,IND v NZ T20 World Cup FINAL - India win third title,Special Event
+2026-03-19,Ugadi,Festival
+2026-03-21,Eid-ul-Fitr,Festival
+2026-03-26,Bengaluru Karaga festival begins,Special Event
+2026-03-27,Sri Rama Navami,Special Event
+2026-03-28,IPL 2026 opener: RCB v SRH (Bangalore),Cricket/Sports
+2026-03-31,Mahavir Jayanti,Special Event
+2026-04-01,Bengaluru Karaga main procession,Special Event
+2026-04-03,Good Friday,Special Event
+2026-04-05,Easter Sunday; IPL: RCB v CSK (Bangalore),Cricket/Sports
+2026-04-14,Ambedkar Jayanti,Special Event
+2026-04-15,IPL: RCB v LSG (Bangalore),Cricket/Sports
+2026-04-18,IPL: RCB v DC (Bangalore),Cricket/Sports
+2026-04-20,Basava Jayanti / Akshaya Tritiya,Special Event
+2026-04-23,IPL: RCB v LSG (Bangalore),Cricket/Sports
+2026-04-24,IPL: RCB v GT (Bangalore),Cricket/Sports
+2026-04-26,TCS World 10K Bengaluru,Special Event
+2026-05-01,May Day,Special Event
+2026-05-26,IPL Qualifier 1: RCB v GT (Dharamsala),Cricket/Sports
+2026-05-28,Bakrid / Eid-al-Adha,Festival
+2026-05-31,IPL 2026 Final,Cricket/Sports
+2026-06-21,June Solstice,Special Event
+2026-06-26,Muharram,Special Event
+2026-07-14,FIFA World Cup semi-final: France v. Spain,Special Event
+2026-07-15,FIFA World Cup semi-final: England v. Argentina,Special Event
+2026-07-18,FIFA World Cup 3rd place play-off: France v. England,Special Event
+2026-07-19,FIFA World Cup FINAL: Spain v. Argentina,Special Event
+2026-08-15,Independence Day,Public Holiday
+2026-08-21,Varamahalakshmi Vrata,Special Event
+2026-08-26,Eid-e-Milad,Festival
+2026-08-28,Partial lunar eclipse; Raksha Bandhan,Special Event
+2026-09-04,Sri Krishna Janmashtami,Special Event
+2026-09-14,Ganesh Chaturthi / Varasiddhi Vinayaka Vrata,Festival
+2026-09-23,September Equinox,Special Event
+2026-09-27,IND v WI 1st ODI (Trivandrum),Special Event
+2026-09-30,IND v WI 2nd ODI (Guwahati),Special Event
+2026-10-02,Gandhi Jayanti,Public Holiday
+2026-10-03,IND v WI 3rd ODI (New Chandigarh),Special Event
+2026-10-06,IND v WI 1st T20I (Lucknow),Special Event
+2026-10-09,IND v WI 2nd T20I (Ranchi),Special Event
+2026-10-10,Mahalaya Amavasya,Special Event
+2026-10-11,IND v WI 3rd T20I (Indore),Special Event
+2026-10-14,IND v WI 4th T20I (Hyderabad),Special Event
+2026-10-17,"IND v WI 5th T20I, (Bengaluru)",Special Event
+2026-10-20,"Mahanavami, Ayudha Pooja",Special Event
+2026-10-21,Vijayadashami / Dussehra,Special Event
+2026-10-25,Maharishi Valmiki Jayanti,Special Event
+2026-11-01,Kannada Rajyotsava,Special Event
+2026-11-08,Naraka Chaturdashi / Deepavali,Special Event
+2026-11-10,Balipadyami / Govardhan Puja - Deepavali,Special Event
+2026-11-11,Bhai Duj,Special Event
+2026-11-14,Guns N' Roses concert,Special Event
+2026-11-17,Bengaluru Tech Summit,Special Event
+2026-11-18,Bengaluru Tech Summit,Special Event
+2026-11-19,Bengaluru Tech Summit,Special Event
+2026-11-24,Guru Nanak Jayanti,Special Event
+2026-11-26,Huttari festival,Special Event
+2026-11-27,Kanakadasa Jayanti,Special Event
+2026-12-05,Echoes of Earth music festival,Special Event
+2026-12-06,Echoes of Earth music festival,Special Event
+2026-12-07,"Kadalekai Parishe, Basavanagudi",Special Event
+2026-12-13,IND v SL 1st ODI (Delhi),Special Event
+2026-12-16,"IND v SL 2nd ODI, (Bengaluru)",Special Event
+2026-12-19,IND v SL 3rd ODI (Ahmedabad),Special Event
+2026-12-22,IND v SL 1st T20I (Rajkot),Special Event
+2026-12-24,Christmas Eve; IND v SL 2nd T20I (Cuttack),Festival
+2026-12-25,Christmas Day,Festival
+2026-12-27,IND v SL 3rd T20I (Pune),Special Event
+2026-12-31,New Year's Eve,Special Event
